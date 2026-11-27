@@ -16,16 +16,28 @@ const sum = function(array) {
   return total;	
 };
 
-const multiply = function() {
-
+const multiply = function(a, b) {
+  return a * b;
 };
 
-const power = function() {
+const power = function(a, b) {
+  return a ** b;
 	
 };
 
-const factorial = function() {
-	
+const factorial = function(n) {
+  let product = 1;
+  
+  for (let i = 1; i <= n; i++) {
+
+  }
+	return product = 1;
+
+  for (let i = 1; i <= n; i++){
+
+  }
+
+  return product
 };
 
 // Do not edit below this line
