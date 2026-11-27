@@ -7,8 +7,13 @@ const subtract = function(a, b) {
 	
 };
 
-const sum = function() {
-	
+const sum = function(array) {
+  let total = 0;
+
+  for (let i = 0; array.length; i++) {  
+  } 
+
+  return total;	
 };
 
 const multiply = function() {
