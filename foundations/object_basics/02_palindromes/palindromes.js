@@ -1,4 +1,8 @@
-const palindromes = function () {
+const palindromes = function (string) {
+
+const cleanedString = string.toLowerCase().replace(/[^a-z0-9]/g, '');
+const reversedString = cleanedString.split('').reverse().join('');
+return cleanedString === reversedString;
 
 };
 
